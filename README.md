@@ -1,5 +1,8 @@
 # AI Huquqiy Yordamchi (Telegram bot)
 
+[![CI](https://github.com/miraziz-Developer/ai_advocat_uz/actions/workflows/ci.yml/badge.svg)](https://github.com/miraziz-Developer/ai_advocat_uz/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)
+
 O'zbekiston qonunchiligi bo'yicha AI yordamchi. Javoblar **faqat lex.uz rasmiy matnlariga** asoslanadi va har bir
 modda havola bilan ko'rsatiladi. Bazada mos modda topilmasa, AI buni ochiq aytadi va o'zidan to'qib chiqarmaydi.
 
